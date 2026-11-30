@@ -11,7 +11,7 @@
 <meta property="og:image" content="https://balancededpartners.com/img/brand/bep-icon-400.png"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..650&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -159,6 +159,50 @@ nav a.navtry{color:var(--terra-d);font-weight:600}
 footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .tagc .big{display:block;font-size:1.35em;font-weight:700;line-height:1.15;margin:2px 0 2px;color:#1a2d47}
+
+/* EdScale look: rounded, friendly, coral buttons that sit on a ledge */
+:root{--ink:#22304a;--terra:#ff7a59;--terra-d:#e65f3e;--terra-l:#ffb59a;--cream:#fff8ef;--cream2:#fff1e4;--line:#f0e4d4;--muted:#5d6878;--serif:'Fredoka',system-ui,sans-serif;--sans:'Nunito',system-ui,sans-serif}
+h1,h2,h3{font-weight:600;letter-spacing:-.01em}
+.ey{letter-spacing:.12em;font-weight:800;color:var(--terra-d)}
+.btn{font-family:var(--serif);font-weight:600;border-radius:999px;padding:14px 26px;font-size:17px}
+.btn.pri{background:var(--terra);box-shadow:0 4px 0 var(--terra-d)}.btn.pri:hover{background:#ff8b6d}.btn.pri:active{transform:translateY(2px);box-shadow:0 2px 0 var(--terra-d)}
+.hero .btn.pri{box-shadow:0 4px 0 var(--terra-d),0 14px 30px rgba(255,122,89,.3)}
+.btn.sec{border:2px solid #e6dccb;background:#fff;color:var(--ink)}.btn.sec:hover{border-color:var(--terra);background:#fff;color:var(--ink)}
+nav .btn{padding:9px 18px;font-size:15px}nav a{font-weight:700}nav a.navtry{color:var(--terra-d)}
+.brand b{font-weight:600}
+.hero{background:linear-gradient(135deg,#ffe9df 0%,#fff4d8 50%,#eaf3ff 100%)}
+.hero h1{font-size:clamp(42px,5.8vw,68px)}
+.hero h1 em{color:var(--terra-d)}
+.stats b{color:var(--terra-d)}
+.ph-main{border-radius:30px;border:8px solid #fff}
+.tagc{border-radius:18px;border:0}
+.card,.tool,.person,.start-g div,.steps3 div{border:1.5px solid var(--line);border-radius:24px;box-shadow:0 2px 0 #efe5d6}
+.card{transition:transform .15s}.card:hover{transform:translateY(-3px)}
+.card .n{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:#ffe9df;color:var(--terra-d);font-size:16px}
+.tool .im{background:linear-gradient(135deg,#ffe9df,#fff4d8 55%,#eaf3ff)}
+.tool .im img{border-radius:12px}
+.chips span{border-radius:999px;background:#fff4ea;border-color:#ffe0cc;font-weight:700;font-size:12.5px}
+.diff{background:#fff}
+.src div{border:1.5px solid var(--line);border-left:6px solid var(--terra);border-radius:18px}
+.headed{background:linear-gradient(135deg,#ffe9df,#fff4d8 55%,#eaf3ff)}
+.steps3 div{border-color:#fff}
+.start-g div:before{background:var(--ink);border-radius:50%;font-family:var(--serif)}
+.faq summary{font-weight:600}
+.faq details{border-radius:16px}
+.pstrip img{border-radius:26px;border:6px solid #fff}
+.contact{background:var(--ink);border-radius:32px;position:relative;overflow:visible}
+.contact .lede{color:#c9d3e3}.contact .btn{background:var(--terra);color:#fff;box-shadow:0 4px 0 var(--terra-d)}.contact .btn:hover{background:#ff8b6d}
+.cinfo small{color:var(--terra-l)}
+.hero .btn{padding:13px 20px;font-size:16px}
+.tools-hd+.cta{margin:22px 0 30px!important}
+/* the EdScale ninja */
+.tools-hd{display:block}
+.nj{display:block;width:100%;height:auto}
+.tools-nj{animation:bob 3.4s ease-in-out infinite}
+.contact-nj{position:absolute;right:40px;top:-176px;width:150px}
+@keyframes bob{50%{transform:translateY(-6px)}}
+@media(prefers-reduced-motion:reduce){.tools-nj{animation:none}}
+@media(max-width:860px){.tools-hd{grid-template-columns:1fr}.tools-nj{width:150px;margin:0 auto}.contact-nj{display:none}}
 </style>
 </head>
 <body>
@@ -216,9 +260,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></section>
 
 <section id="tools"><div class="wrap">
-<div class="ey">Our tools</div>
-<h2>Built for the work teachers do every week</h2>
-<p class="lede">EdScale, our math tool, covers grades K–6. Teachers pick the standards and levels, and every question, slide, and line of text can be edited before it prints or gets presented.</p>
+<div class="tools-hd"><div><div class="ey">Our tools</div> <h2>Meet EdScale, built for the work teachers do every week</h2> <p class="lede">EdScale, our math tool, covers grades K–6. Teachers pick the standards and levels, and every question, slide, and line of text can be edited before it prints or gets presented.</p></div></div>
 <div class="cta" style="margin:-6px 0 26px"><a class="btn pri" href="https://app.balancededpartners.com">Try EdScale free</a><a class="btn sec" href="https://calendly.com/jesse-balancededpartners/30min" target="_blank" rel="noopener">Bring it to your school</a></div>
 <div class="tools-g">
 <div class="tool wide"><div class="tx"><h3>Reteach lessons from checkpoint data</h3><p>Enter a standard's checkpoint results by level. The builder sets the target level and lays out the lesson: reteach data, the goal and the most common mistake, a teacher model, strategy talk, and independent practice.</p><div class="chips"><span>PowerPoint and Google Slides</span><span>Present mode</span><span>Every slide editable</span></div></div><div class="im"><img src="img/tool-reteach-data.jpg" alt="Reteach data slide showing checkpoint percentages by proficiency level" loading="lazy"/></div></div>
